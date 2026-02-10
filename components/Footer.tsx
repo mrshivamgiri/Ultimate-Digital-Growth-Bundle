@@ -7,9 +7,13 @@ const Footer: React.FC = () => {
       <div className="container mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-1">
-            <div className="flex items-center gap-2 mb-6">
-              <div className="w-8 h-8 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg flex items-center justify-center font-bold text-white">E</div>
-              <span className="text-xl font-display font-bold tracking-tight">ETERY</span>
+            <div className="flex items-center gap-3 mb-6">
+              <img 
+                src="https://picasso.cosmofeed.com/picture-profile.s3-ap-south-1.amazonaws.com/my_image1770708868-2026-10-02-07-34-29.png?w=600&&q=100" 
+                alt="Logo" 
+                className="w-8 h-8 rounded-lg object-cover"
+              />
+              <span className="text-xl font-display font-bold tracking-tight">UDGB</span>
             </div>
             <p className="text-white/40 text-sm leading-relaxed">
               Empowering the next generation of builders with intelligent tools and seamless workflows.

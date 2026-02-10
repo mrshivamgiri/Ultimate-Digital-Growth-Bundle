@@ -4,6 +4,17 @@ import { motion } from 'framer-motion';
 import { Sparkles, ArrowRight, CheckCircle2, Zap } from 'lucide-react';
 
 const Hero: React.FC = () => {
+  const BUNDLE_LINK = "https://superprofile.bio/vp/udgb";
+
+  const handleGetAccess = () => {
+    window.open(BUNDLE_LINK, '_blank', 'noopener,noreferrer');
+  };
+
+  const scrollToVault = () => {
+    const el = document.getElementById('vault');
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
     <section className="relative pt-40 pb-20 overflow-hidden">
       <div className="container mx-auto px-6 relative z-10 text-center">
@@ -44,11 +55,17 @@ const Hero: React.FC = () => {
           className="flex flex-col items-center gap-6"
         >
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
-            <button className="w-full sm:w-auto px-10 py-5 bg-white text-black font-extrabold rounded-full hover:bg-indigo-50 transition-all flex items-center justify-center gap-3 text-xl group shadow-[0_0_30px_rgba(255,255,255,0.2)]">
+            <button 
+              onClick={handleGetAccess}
+              className="premium-btn w-full sm:w-auto px-10 py-5 bg-white text-black font-extrabold rounded-full hover:bg-white transition-all flex items-center justify-center gap-3 text-xl group shadow-[0_0_50px_rgba(79,70,229,0.3)] hover:shadow-[0_0_60px_rgba(79,70,229,0.5)]"
+            >
               GET INSTANT ACCESS — ₹199
               <ArrowRight className="w-6 h-6 group-hover:translate-x-1 transition-transform" />
             </button>
-            <button className="w-full sm:w-auto px-8 py-5 glass text-white font-bold rounded-full hover:bg-white/10 transition-all text-lg">
+            <button 
+              onClick={scrollToVault}
+              className="w-full sm:w-auto px-8 py-5 glass text-white font-bold rounded-full hover:bg-white/10 transition-all text-lg"
+            >
               See what's inside
             </button>
           </div>

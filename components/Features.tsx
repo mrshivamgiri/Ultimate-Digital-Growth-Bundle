@@ -42,7 +42,6 @@ const bundleContents = [
   }
 ];
 
-// Added Variants type to prevent string literal inference errors in transition config
 const iconVariants: Variants = {
   initial: { scale: 1, rotate: 0 },
   hover: { 
@@ -56,7 +55,6 @@ const iconVariants: Variants = {
   }
 };
 
-// Added Variants type and explicit typing for map index to fix easing and transition errors
 const containerVariants: Variants = {
   initial: { opacity: 0, y: 20 },
   visible: (i: number) => ({
@@ -71,6 +69,12 @@ const containerVariants: Variants = {
 };
 
 const Features: React.FC = () => {
+  const BUNDLE_LINK = "https://superprofile.bio/vp/udgb";
+
+  const handleUnlock = () => {
+    window.open(BUNDLE_LINK, '_blank', 'noopener,noreferrer');
+  };
+
   return (
     <section id="vault" className="py-24 relative overflow-hidden bg-white/[0.02]">
       <div className="container mx-auto px-6">
@@ -144,7 +148,10 @@ const Features: React.FC = () => {
         
         <div className="mt-16 text-center">
           <p className="text-white/40 font-medium mb-8">Plus 10+ Bonus Digital Tools & Resources worth ₹19,999</p>
-          <button className="px-12 py-5 bg-white text-black font-black rounded-full hover:scale-105 transition-all shadow-[0_20px_40px_rgba(255,255,255,0.1)]">
+          <button 
+            onClick={handleUnlock}
+            className="px-12 py-5 bg-white text-black font-black rounded-full hover:scale-105 transition-all shadow-[0_20px_40px_rgba(255,255,255,0.1)] uppercase tracking-wider"
+          >
             UNLOCK EVERYTHING NOW
           </button>
         </div>

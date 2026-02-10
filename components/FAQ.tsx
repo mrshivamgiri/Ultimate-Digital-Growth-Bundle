@@ -13,6 +13,11 @@ const faqs = [
 
 const FAQ: React.FC = () => {
   const [openIdx, setOpenIdx] = useState<number | null>(0);
+  const BUNDLE_LINK = "https://superprofile.bio/vp/udgb";
+
+  const handleClaimAccess = () => {
+    window.open(BUNDLE_LINK, '_blank', 'noopener,noreferrer');
+  };
 
   return (
     <section id="faq" className="py-24">
@@ -54,7 +59,10 @@ const FAQ: React.FC = () => {
            <div className="absolute inset-0 bg-indigo-500/5 blur-[50px] pointer-events-none" />
            <h3 className="text-3xl md:text-4xl font-display font-bold mb-6">Ready to scale your digital presence?</h3>
            <p className="text-white/60 mb-10 max-w-xl mx-auto">This price will increase back to ₹1,999 in the next 24 hours. Don't wait until it's too late.</p>
-           <button className="px-12 py-5 bg-white text-black font-black rounded-full hover:scale-105 transition-all text-xl shadow-[0_0_50px_rgba(255,255,255,0.2)]">
+           <button 
+            onClick={handleClaimAccess}
+            className="premium-btn px-12 py-5 bg-white text-black font-black rounded-full hover:scale-105 transition-all text-xl shadow-[0_0_50px_rgba(255,255,255,0.2)]"
+           >
               CLAIM YOUR ACCESS FOR ₹199
            </button>
         </div>

@@ -1,8 +1,5 @@
 {
-  "name": "Etery Clone - AI Dashboard",
-  "description": "A high-performance, aesthetically pleasing AI landing page and dashboard inspired by Etery, featuring smooth Framer Motion animations and Gemini-powered smart features.",
-  "requestFramePermissions": [
-    "camera",
-    "microphone"
-  ]
+  "name": "UDGB",
+  "description": "A high-performance, aesthetically pleasing landing page for the Digital Growth Bundle, featuring smooth animations and high-converting CTAs.",
+  "requestFramePermissions": []
 }

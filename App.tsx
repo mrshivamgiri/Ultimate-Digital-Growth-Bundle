@@ -5,11 +5,12 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Features from './components/Features';
 import Showcase from './components/Showcase';
-import AICopilot from './components/AICopilot';
+import FloatingCTA from './components/AICopilot';
 import Footer from './components/Footer';
 import Audience from './components/Audience';
 import FAQ from './components/FAQ';
 import TrustBar from './components/TrustBar';
+import Reviews from './components/Reviews';
 
 const BackgroundStars: React.FC = () => {
   const stars = useMemo(() => {
@@ -37,8 +38,7 @@ const BackgroundStars: React.FC = () => {
             left: star.left,
             '--duration': `${star.duration}s`,
             opacity: star.opacity,
-            // Fixed: changed 'i' to 'star.id' as 'i' was not defined in this map context
-            background: star.id % 3 === 0 ? '#a5b4fc' : 'white', // Slight color variance
+            background: star.id % 3 === 0 ? '#a5b4fc' : 'white',
             boxShadow: star.size > 1 ? '0 0 3px rgba(255,255,255,0.4)' : 'none',
           } as any}
         />
@@ -124,9 +124,10 @@ const App: React.FC = () => {
         <TrustBar />
         <Showcase />
         <Features />
+        <Reviews />
         <Audience />
         <FAQ />
-        <AICopilot />
+        <FloatingCTA />
       </main>
 
       <Footer />
